@@ -1,0 +1,13 @@
+# --- Control Panel UI ---
+PyQt6
+PyQt6-WebEngine
+
+# --- IMU Sensor Processing ---
+numpy
+
+# --- Local Network Communication ---
+SimpleWebSocketServer
+websocket-client
+
+# --- Packaging & Distribution ---
+pyinstaller
